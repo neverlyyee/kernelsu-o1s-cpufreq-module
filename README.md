@@ -48,5 +48,6 @@ open an issue and say your model, firmware and what you changed. maybe ill fix i
 credits
 
 • kernel exploit (root): kurtulusakyuz/IonStack_S21
+
 • KernelSU by tiann and contributors
 • vibecoded with claude
