@@ -44,3 +44,9 @@ stuff that's not perfect
 bugs
 
 open an issue and say your model, firmware and what you changed. maybe ill fix it
+
+credits
+
+• kernel exploit (root): kurtulusakyuz/IonStack_S21
+• KernelSU by tiann and contributors
+• vibecoded with claude
